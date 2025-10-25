@@ -1,0 +1,18 @@
+{
+"manifest_version": 3,
+"name": "Image Extractor Gallery",
+"description": "Extract all images from the current page and show them in one gallery.",
+"version": "1.0",
+"permissions": [
+"scripting",
+"activeTab",
+"storage"
+],
+"host_permissions": [
+"<all_urls>"
+],
+"action": {
+"default_title": "Extract images",
+"default_popup": "popup.html"
+}
+}
